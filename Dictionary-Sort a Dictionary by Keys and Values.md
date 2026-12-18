@@ -30,9 +30,20 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+```
+dict1 = {'a': 10, 'b': 20, 'c': 30}
+dict2 = {'d': 40, 'e': 50, 'f': 60}
+def merge(dict1, dict2):
+    merged_dict = {**dict1, **dict2}
+    return merged_dict
+result = merge(dict1, dict2)
+print("Merged Dictionary:", result)
+```
 
 ## Sample Output
+<img width="1253" height="52" alt="image" src="https://github.com/user-attachments/assets/96fa7281-8823-452c-8069-967cf2a643c5" />
+
 
 ## Result
+Thus, the Python program merges two dictionaries and combines their key-value pairs.
 
