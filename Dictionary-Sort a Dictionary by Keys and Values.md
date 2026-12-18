@@ -31,19 +31,27 @@ To write a Python program that sorts a dictionary's:
 
 ## 🧪Program
 ```
-dict1 = {'a': 10, 'b': 20, 'c': 30}
-dict2 = {'d': 40, 'e': 50, 'f': 60}
-def merge(dict1, dict2):
-    merged_dict = {**dict1, **dict2}
-    return merged_dict
-result = merge(dict1, dict2)
-print("Merged Dictionary:", result)
+dictionary = {
+    'b': 'banana',
+    'a': 'apple',
+    'd': 'orange',
+    'c': 'grapes'
+}
+
+sort_by_keys = dict(sorted(dictionary.items()))
+sort_by_values = dict(sorted(dictionary.items(), key=lambda item: item[1]))
+print("Original Dictionary:", dictionary)
+print("Dictionary sorted by keys:", sort_by_keys)
+print("Dictionary sorted by values:", sort_by_values)
 ```
 
 ## Sample Output
-<img width="1253" height="52" alt="image" src="https://github.com/user-attachments/assets/96fa7281-8823-452c-8069-967cf2a643c5" />
+<img width="1232" height="93" alt="image" src="https://github.com/user-attachments/assets/4d06613c-cc51-424c-8963-9c4b8be75b40" />
 
 
 ## Result
+Thus, the Python program that sorts a dictionary's keys in alphabetical order and values in alphabetical order.
+
+
 Thus, the Python program merges two dictionaries and combines their key-value pairs.
 
